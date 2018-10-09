@@ -1,22 +1,28 @@
 The tasks each person did, please add anything I've missed.
-###Bryn
+
+### Bryn
 * Kick-off mechanic
 * Ball behaviour
-###Oscar
+
+### Oscar
 * Boosting
 * Jumping (unused)
 * Pitch lines
-###Arthur
+
+### Arthur
 * Camera resolution
 * Player input
 * Game manual
-###Filip
+
+### Filip
 * Player collisions
 * Main menu (unused)
-###Jake
+
+### Jake
 * Sounds
 * Audio manager
 * Animations
-###Thomas
+
+### Thomas
 * Goals
 * End state
